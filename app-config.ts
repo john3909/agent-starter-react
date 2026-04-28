@@ -33,8 +33,8 @@ export interface AppConfig {
 }
 
 export const APP_CONFIG_DEFAULTS: AppConfig = {
-  companyName: 'LiveKit',
-  pageTitle: 'LiveKit Voice Agent',
+  companyName: 'Friday',
+  pageTitle: 'Friday',
   pageDescription: 'A voice agent built with LiveKit',
 
   supportsChatInput: true,
@@ -46,7 +46,7 @@ export const APP_CONFIG_DEFAULTS: AppConfig = {
   accent: '#002cf2',
   logoDark: '/lk-logo-dark.svg',
   accentDark: '#1fd5f9',
-  startButtonText: 'Start call',
+  startButtonText: 'Talk to Friday',
 
   // optional: audio visualization configuration
   // audioVisualizerType: 'bar',
